@@ -1,0 +1,13 @@
+[project]
+name = "bigram-lm"
+version = "1.0.0"
+description = "Unigram dan bigram language model Bahasa Indonesia dari nol"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
