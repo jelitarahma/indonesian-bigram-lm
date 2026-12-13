@@ -1,10 +1,5 @@
-# Indonesian Bigram Language Model
-
-Unigram dan bigram language model Bahasa Indonesia dari nol menggunakan Python standar.
-
 ## Instalasi
-
-Butuh Python 3.10 atau lebih baru. Tidak ada library eksternal yang perlu di-install untuk menjalankan program utama.
+Project ini membutuhkan Python 3.10 atau lebih baru.
 
 Clone repository dari GitHub, lalu masuk ke folder proyek:
 
