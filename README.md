@@ -6,20 +6,11 @@ Unigram dan bigram language model Bahasa Indonesia dari nol menggunakan Python s
 
 Butuh Python 3.10 atau lebih baru. Tidak ada library eksternal yang perlu di-install untuk menjalankan program utama.
 
-### 1. Melalui GitHub (`git clone`)
+Clone repository dari GitHub, lalu masuk ke folder proyek:
 
 ```bash
 git clone https://github.com/jelitarahma/indonesian-bigram-lm.git
 cd indonesian-bigram-lm
-```
-
-### 2. Melalui file ZIP
-
-- Unduh repository sebagai ZIP dari GitHub (`Code` → `Download ZIP`), atau gunakan arsip ZIP yang membungkus folder induk proyek (`tugas_bigram.zip`, bukan file-file proyek yang di-zip terpisah tanpa folder induk).
-- Ekstrak file ZIP, lalu masuk ke folder induk hasil ekstrak (folder yang berisi `main.py`, `bigram_lm/`, `data/`, dan `tests/`):
-
-```bash
-cd indonesian-bigram-lm-main   # atau cd tugas_bigram
 ```
 
 ## Running
